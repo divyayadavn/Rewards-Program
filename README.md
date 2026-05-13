@@ -45,7 +45,7 @@ The application follows a standard **layered (n-tier) architecture** where each 
                           ▼
 ┌──────────────────────────────────────────────────────────┐
 │                   CONTROLLER LAYER                       │
-│   RewardsController · WelcomeController                  │
+│                RewardsController         
 │   - Receives and validates HTTP requests                 │
 │   - Delegates all logic to the Service layer             │
 │   - Returns ResponseEntity with JSON                     │
